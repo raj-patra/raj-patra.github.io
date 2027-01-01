@@ -33,7 +33,7 @@ jobs:
         npm install
 
     - name: Install Dart Sass
-      run: sudo snap install dart-sass
+      run: npm install -g sass@1.69.5
 
     - name: Build
       run: hugo --minify
