@@ -33,10 +33,12 @@ jobs:
         npm install
 
     - name: Install Dart Sass
-      run: npm install -g sass@1.69.5
+      run: npm install sass@1.69.5
 
     - name: Build
-      run: hugo --minify
+      run: |
+        export PATH="$PATH:$(pwd)/node_modules/.bin"
+        hugo --minify
 
     # push the generated content into the `gh-pages` branch.
     - name: Deploy
