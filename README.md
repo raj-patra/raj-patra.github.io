@@ -26,6 +26,21 @@ mise install
 mise run server
 ```
 
+## Building Locally
+
+- Build hugo site
+
+```
+mise run build
+```
+
+- Push to GitHub Pages 
+
+```
+mise exec -- npm install -g gh-pages
+mise exec -- gh-pages -d public
+```
+
 ## Updating theme
 
 - To update theme to latest release, run:

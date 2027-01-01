@@ -10,6 +10,14 @@ section:
 
 # Your accomplishments
 accomplishments:
+- name: Group 2 Social / Behavioral Research Investigators and Key Personnel
+  timeline: "May 2025 - May 2028"
+  organization:
+    name: CITI Program
+    url: https://www.citiprogram.org/
+  courseOverview: The Collaborative Institutional Training Initiative (CITI Program) is dedicated to serving the training needs of colleges and universities, healthcare institutions, technology and research organizations, and governmental agencies, as they foster integrity and professional advancement of their learners.
+  certificateURL: "https://www.citiprogram.org/verify/?w1487d289-4997-4912-b9a2-a80644288861-69812283"
+
 - name: Certified Data Scientist
   timeline: "Nov 2021 - Oct 2022"
   organization:
