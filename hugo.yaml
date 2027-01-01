@@ -1,8 +1,8 @@
 # ⚠️ If hosting under a repo path, use full URL (e.g. https://<github_username>.github.io/<repo_name>) or images won’t display correctly
-baseURL: https://toha-preview.hugo-themes.com
+baseURL: https://raj-patra.github.io
 
-locale: bn
-title: "John's Blog"
+locale: en
+title: "Raj's Portfolio"
 
 # Use Hugo modules to add theme
 module:
@@ -24,13 +24,13 @@ languages:
   en:
     locale: en
     label: English
-    title: "John's Blog"
+    title: "Raj's Portfolio"
     weight: 1
-  bn:
-    locale: bn
-    label: বাংলা
-    title: জনের ব্লগ
-    weight: 2
+  # bn:
+  #   locale: bn
+  #   label: বাংলা
+  #   title: জনের ব্লগ
+  #   weight: 2
 # default language for the content
 defaultContentLanguage: en
 
@@ -70,7 +70,7 @@ params:
     favicon: /images/site/favicon.png
 
   # GitHub repo of your site
-  gitRepo: https://github.com/hugo-toha/hugo-toha.github.io
+  gitRepo: https://github.com/raj-patra/raj-patra.github.io
   # Default branch of your Git repo
   gitBranch: main
 
@@ -100,7 +100,7 @@ params:
 
     # Enable and configure blog posts
     blog:
-      enable: true
+      enable: false
       showAuthor: true # shows the author of post (defaults true)
       # Share post on different social media
       shareButtons:
@@ -117,7 +117,7 @@ params:
 
         # Enable & configure "Notes" features
     notes:
-      enable: true
+      enable: false
 
     # Enable comment feature. There, should be only one of them.
     comment:
@@ -155,7 +155,7 @@ params:
 
           # Enable Analytics
     analytics:
-      enable: true
+      enable: false
       services:
         # Google Analytics
         google:

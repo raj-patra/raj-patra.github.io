@@ -15,7 +15,7 @@ run = "hugo --gc --minify"
 [tasks.server]
 description = "Run hugo server"
 depends = "install"
-run = "hugo server -w"
+run = "cmd /c hugo-server.bat"
 
 [tasks.update]
 description = "Update the theme to latest release"

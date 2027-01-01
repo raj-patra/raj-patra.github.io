@@ -2,23 +2,22 @@
 section:
   name: Achievements
   id: achievements
-  enable: true
-  weight: 10
+  enable: false
+  weight: 9
   showOnNavbar: true
-  # Can optionally hide the title in sections
   # hideTitle: true
 
 # Your achievements achievements
 achievements:
-- title: Best Presenter
-  image: /images/sections/achievements/presenter.jpg
-  summary: Best presenter in the 2020 XYZ conference.
-- title: Champion
-  image: /images/sections/achievements/sport.jpg
-  summary: Champion in cycling inter-city cycling championship 2020.
+- title: Cansat Competition 2019
+  image: images/sections/achievements/cansat.jpg
+  summary: Secured 66th International rank in Cansat competition conducted by American Astronomical Society (AAS).
+- title: Elected Secretary, Tech Society, IIIT-Bh
+  image: images/sections/achievements/secy.jpg
+  summary: Responsible for conducting events, workshops, tech talks and competitions in the campus.
 - title: Graduation
-  image: /images/sections/achievements/graduation-cap.jpg
-  summary: Received Bachelor of Science (B.Sc.) in Computer Science and Engineer from XYZ University.
-- title: Award Winner
-  image: /images/sections/achievements/woman-winner.jpg
-  summary: Wined best paper award at IEE Conference 2020.
+  image: images/sections/achievements/graduation-cap.jpg
+  summary: Received Bachelor of Technology (B.Tech.) in Electronics and Telecommunication from IIIT-Bh University.
+- title: More to come...
+  image: images/sections/achievements/hope.jpg
+  summary: Hoping that this list will keep on growing.

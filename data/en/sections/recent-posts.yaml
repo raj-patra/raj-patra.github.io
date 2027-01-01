@@ -2,10 +2,9 @@
 section:
   name: Recent Posts
   id: recent-posts
-  enable: true
-  weight: 8
-  showOnNavbar: true
-  # Can optionally hide the title in sections
+  enable: false
+  weight: 7
+  showOnNavbar: false
   # hideTitle: true
 
 # no additional configuration is required

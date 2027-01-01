@@ -1,65 +1,111 @@
-# section information
 section:
   name: Projects
   id: projects
   enable: true
-  weight: 5
+  weight: 4
   showOnNavbar: true
-  # Can optionally hide the title in sections
   # hideTitle: true
 
-# filter buttons
 buttons:
 - name: All
   filter: "all"
 - name: Professional
   filter: "professional"
-- name: Academic
-  filter: "academic"
 - name: Hobby
   filter: "hobby"
 
-# your projects
 projects:
-- name: Kubernetes
-  logo: /images/sections/projects/kubernetes.png
-  role: Contributor
-  timeline: "March 2018 - Present"
-  repo: https://github.com/kubernetes/kubernetes # If your project is a public repo on GitHub, then provide this link. it will show star count.
-  #url: ""  # If your project is not a public repo but it has a website or any external details url then provide it here. don't provide "repo" and "url" simultaneously.
-  summary: Production-Grade Container Scheduling and Management.
-  tags: ["professional", "kubernetes", "cloud"]
+- name: Deep Saccades
+  logo: images/sections/projects/tg.png
+  role: Owner
+  timeline: "Nov 2026 - Dec 2026"
+  url: "https://github.com/raj-patra/deep-saccades"
+  summary: Do Transformers See Interfaces Like CNNs? -- UI saliency on UEyes. A controlled comparison of CNN and Vision Transformer encoders for predicting where people look on user interfaces (webpages, desktop apps, mobile apps, posters), using the UEyes eye-tracking dataset.
+  tags: ["research", "professional"]
 
-- name: Tensorflow
-  logo: /images/sections/projects/tensorflow.png
-  role: Developer
-  timeline: "Jun 2018 - Present"
-  repo: https://github.com/tensorflow/tensorflow
-  #url: ""
-  summary: An Open Source Machine Learning Framework for Everyone.
+- name: Nicole - Telegram Bot
+  logo: images/sections/projects/tg.png
+  role: Owner
+  timeline: "Jun 2021 - Dec 2023"
+  url: "https://t.me/a_ignorant_mortal_bot"
+  summary: Nicole is now a telegram bot offering its native chatterbot abilities along with a collection of fun interactions taking the help of various public APIs and services.
+  tags: ["hobby", "bot", "telegram"]
+
+- name: Genesis - Telegram Bot
+  logo: images/sections/projects/tg.png
+  role: Owner
+  timeline: "Jun 2021 - Dec 2023"
+  url: "https://t.me/genesis_lib_bot"
+  summary: Genesis is a digital librarian. An Inline Telegram bot that helps you download books/articles from the infamous website [The Library Genesis](http://gen.lib.rus.ec/index.php). Try it out now.
+  tags: ["hobby", "bot", "telegram"]
+
+- name: Afterlife
+  logo: images/sections/projects/tg.png
+  role: Owner
+  timeline: "Jun 2021 - On going"
+  url: "https://github.com/raj-patra/afterlife"
+  summary: Afterlife is a minimalistic HUD made with Tkinter. It brings all the important functions of Windows to the fingertips of its users along with popular internet services/utilities.
+  tags: ["hobby", "bot", "telegram"]
+
+- name: Text Classifier
+  role: Owner
+  timeline: "Aug 2021 - Jan 2025"
+  summary: Researched, conceptualized and developed text classifiers which classify customer verbatims into various buckets which help identify issues faced by customers which in turn can drive customer satisfaction.
+  tags: ["professional", "data-science"]
+
+- name: Emotion Classifier
+  logo: images/sections/projects/tf.png
+  role: Maintainer
+  timeline: "Nov 2019 - Dec 2019"
+  repo: https://github.com/raj-patra/Emotion-classifier
+  summary: Real-time recognition of emotions and pulse detection from webcam video.
   tags: ["professional", "machine-learning"]
 
-- name: A sample academic paper
-  role: Team Lead
-  timeline: "Jan 2017 - Nov 2017"
-  url: "https://www.example.com"
-  summary: Lorem ipsum dolor sit amet consectetur adipisicing elit. Sapiente eius reprehenderit animi suscipit autem eligendi esse amet aliquid error eum. Accusantium distinctio soluta aliquid quas placeat modi suscipit eligendi nisi.
-  tags: ["academic","iot"]
-
-- name: Nocode
-  logo: /images/sections/projects/no-code.png
-  role: Nothing
-  timeline: "Oct 2019 - Dec 2019"
-  repo: https://github.com/kelseyhightower/nocode
-  #url: ""
-  summary: The best way to write secure and reliable applications. Write nothing; deploy nowhere.
-  tags: ["hobby", "fun"]
-
-- name: Toha
-  logo: /images/sections/projects/toha.png
-  image: /images/sections/projects/toha_website.png
+- name: DinoRun.ai
+  logo: images/sections/projects/dino.png
   role: Owner
-  timeline: "Jun 2019 - Present"
-  repo: https://github.com/hossainemruz/toha
-  summary: A Hugo theme for personal portfolio.
-  tags: ["hobby","hugo","theme","professional"]
+  timeline: "Dec 2019 - Dec 2019"
+  repo: https://github.com/raj-patra/Dino-run
+  summary: A Deep Convolutional Neural Network to play Google Chrome's offline Dino Run game by learning action patterns from visual input using a Reinforcement Learning Algorithm.
+  tags: ["hobby", "fun", "deep-learning", "cnn"]
+
+- name: Sudoku Solver
+  role: Owner
+  timeline: "Feb 2020 - Feb 2020"
+  repo: https://github.com/raj-patra/Sudoku-solver
+  summary: This Project generates a sudoku based on difficulty level sent as input. It then solves the puzzle using a Convolutional Neural Network. Achieved accuracy of over 90%.
+  tags: ["hobby","fun","cnn"]
+
+- name: Brain Tumor detection
+  logo: images/sections/projects/matlab.png
+  role: Maintainer
+  timeline: "Mar 2020 - Apr 2020"
+  repo: https://github.com/raj-patra/Brain-tumor-extraction
+  summary: A Morphological extraction procedure for Brain Tumors from MRI images using MATLAB. Employs several Image Processing techiniques. (GUI included)
+  tags: ["professional", "image-processing"]
+
+# - name: Model Automation
+#   role: Owner
+#   timeline: "Dec 2022 - Dec 2022"
+#   summary: Designed various Linear Regression models used for market research and gather insights around customer experience. Models were used to derive relationships between important business KPIs.
+#   tags: ["professional", "data-science"]
+
+# - name: LTV Analysis
+#   role: Maintainer
+#   timeline: "Feb 2022 - On going"
+#   summary: Understand customer experiences, derive sentiment and perform behavioral analysis to create new measures, identify opportunity segments, identify areas of focus and predict financial outcomes.
+#   tags: ["professional", "data-science"]
+
+# - name: Nicole - The Chat bot
+#   role: Owner
+#   timeline: "Aug 2018 - Nov 2018"
+#   repo: "https://github.com/raj-patra/Chat-bot"
+#   summary: Nicole is an intelligent & conversational chatbot made out of AIML files.
+#   tags: ["hobby", "gui", "aiml"]
+
+# - name: Cryptogram
+#   role: Owner
+#   timeline: "June 2021 - Aug 2022"
+#   repo: "https://github.com/raj-patra/cryptogram"
+#   summary: Cryptography engine with all the popular encrypting algorithms.
+#   tags: ["hobby", "gui", "aiml"]

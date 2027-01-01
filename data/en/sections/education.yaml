@@ -4,101 +4,99 @@ section:
   id: education
   template: sections/education.html # Use "sections/education-alt.html for alternate template.
   enable: true
-  weight: 4
+  weight: 5
   showOnNavbar: true
-  # Can optionally hide the title in sections
   # hideTitle: true
 
 degrees:
-- name: Ph.D in Quantum Cryptography
-  icon: fa-microscope
-  timeframe: 2016-2020
-  institution:
-    name: ABC University of Technology
-    url: "#"
-    logo: /images/sections/education/tech_college.png
-    # Can optionally show a different logo for dark theme
-    # darkLogo: /images/sections/education/tech_college.png
-  grade: #(optional)
-    scale: CGPA
-    achieved: 3.6
-    outOf: 4
-  publications: #(optional)
-  - title: Lorem ipsum dolor sit amet, consectetur adipiscing elit.
-    url: "#"
-  - title: Fusce eu augue ut odio porttitor pulvinar.
-    url: "#"
-  - title: Nullam vitae orci tincidunt purus viverra pulvinar.
-    url: "#"
-- name: B.Sc. in Computer Science & Engineering
+- name: M.S. Computer Science (Artificial Intelligence)
   icon: fa-graduation-cap
-  timeframe: 2012-2016
+  timeframe: 2025-2027
   institution:
-    name: University of XYZ
-    url: "#"
-    logo: /images/sections/education/university.jpg
-    # Can optionally show a different logo for dark theme
-    # darkLogo: /images/sections/education/university.jpg
-  grade: #(optional)
-    scale: CGPA
-    achieved: 3.5
-    outOf: 4
-  takenCourses: #(optional)
+    name: Georgia Tech, College of Computing
+    url: "https://www.gatech.edu/"
+  grade:
+    scale: GPA
+    achieved: 4.0
+    outOf: 4.0
+  takenCourses:
     # if true, the courses will be rendered as a table otherwise it will render as a list and the grades will be hidden.
     showGrades: true
-    collapseAfter: 3
     courses:
-    - name: Data Structures and Algorithm
-      achieved: 3.75
-      outOf: 4
-    - name: Network Security
-      achieved: 3.80
-      outOf: 4
-    - name: Operating System
-      achieved: 3.5
-      outOf: 4
-    - name: Artificial Intelligent
-      achieved: 3.75
-      outOf: 4
-  publications: #(optional)
-  - title: Lorem ipsum dolor sit amet, consectetur adipiscing elit.
-    url: "#"
-  - title: Fusce eu augue ut odio porttitor pulvinar.
-    url: "#"
-  extracurricularActivities: #(optional)
-  - In vitae facilisis est, eget porta sem.
-  - Vestibulum consectetur lorem justo, at laoreet lorem feugiat et.
-  - Duis sed massa feugiat, ornare justo et, aliquam est.
-  - Pellentesque ut fringilla magna.
-  customSections: #(optional)
-    - name: Thesis
-      content: Lorem ipsum dolor sit amet, consectetur adipiscing elit.
-    - name: Supervisor
-      content: Fusce eu augue ut odio porttitor pulvinar.
+    - name: Knowledge Based AI
+      achieved: 3
+      outOf: 3
+    - name: Human Computer Interaction
+      achieved: 3
+      outOf: 3
+    - name: Artificial Intelligence
+      achieved: 3
+      outOf: 3
+    - name: Data Analytics and Security
+      achieved: 3
+      outOf: 3
+    - name: Software Development Process 
+      achieved: 3
+      outOf: 3
+    - name: AI, Ethics and Society
+      achieved: 3
+      outOf: 3
+    - name: Information Security
+      achieved: 3
+      outOf: 3
+    - name: Health Informatics
+      achieved: 3
+      outOf: 3
+    - name: Deep Learning
+      achieved: 3
+      outOf: 3
+
+- name: B.Tech. in Electronics and Telecommunication Engineering
+  icon: fa-graduation-cap
+  timeframe: 2017-2021
+  institution:
+    name: IIIT Bhubaneswar, Odisha, IN
+    url: "https://www.iiit-bh.ac.in/"
+  grade:
+    scale: CGPA
+    achieved: 8.2
+    outOf: 10
+  takenCourses:
+    # if true, the courses will be rendered as a table otherwise it will render as a list and the grades will be hidden.
+    # showGrades: false
+    # courses:
+    # - name: Data Structures and Algorithms
+    #   achieved: 10
+    #   outOf: 10
+  extracurricularActivities:
+  - Elected Tech-Secretary for TeSoc-2019-20. (The Technical Society of IIIT-Bh)
+  - Secured 66th International rank in Cansat competition 2019 (By American Astronomical Society, AAS).
+  - Member of P-Soc. (Programming Society, IIIT-Bh, 2018-21)
+  - Organised Advaita 2020 (Techno-Cult Festival of IIIT-Bh) as Convener.
+  - Organised Fetē 2020 (Food Festival of IIIT-Bh) as Organizer.
+
 - name: Higher Secondary School Certificate
   icon: fa-university
-  timeframe: 2010-2012
+  timeframe: 2015-2017
   institution:
-    name: MST College of Science
-    url: "#"
-    logo: /images/sections/education/science_college.png
-    # Can optionally show a different logo for dark theme
-    # darkLogo: /images/sections/education/science_college.png
-  grade: #(optional)
-    scale: GPA
-    achieved: 5
-    outOf: 5
-  extracurricularActivities: #(optional)
-  - In vitae facilisis est, eget porta sem.
-  - Vestibulum consectetur lorem justo, at laoreet lorem feugiat et.
-  - Duis sed massa feugiat, ornare justo et, aliquam est.
-  - Pellentesque ut fringilla magna.
+    name: Khallikote University, Odisha, IN
+    url: "http://www.kub.ac.in/"
+  grade:
+    scale: Percentage
+    achieved: 83
+    outOf: 100
+  extracurricularActivities:
+  - Geological Field Survey for 4th optional subject.
+  - Selected in the University Badminton Team.
+  - Volunteered for Student Council Elections.
+
 - name: Secondary School Certificate
   icon: fa-school
-  timeframe: 2005-2010
+  timeframe: 2003-2015
   institution:
-    name: JK School of Science
-  grade: #(optional)
-    scale: GPA
-    achieved: 4.5
-    outOf: 5
+    name: De Paul School, Brahmapur, Odisha, IN
+    url: "https://dpsbam.in/"
+  grade:
+    scale: Percentage
+    achieved: 93.6
+    outOf: 100
