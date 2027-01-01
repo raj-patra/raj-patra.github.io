@@ -23,6 +23,9 @@ jobs:
         run: |
           mise run update-to-main
 
+      - name: Install Dart Sass
+        run: sudo snap install dart-sass
+
       - name: Build
         run: |
           # build the site

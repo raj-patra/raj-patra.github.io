@@ -18,6 +18,9 @@ jobs:
         run: |
           mise run install # install theme dependency
 
+      - name: Install Dart Sass
+        run: sudo snap install dart-sass
+
       - name: Build
         run: |
           hugo --minify
