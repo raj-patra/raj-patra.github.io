@@ -10,7 +10,7 @@ run = ["hugo mod tidy", "hugo mod npm pack", "npm install"]
 [tasks.build]
 description = "Build Hugo site"
 depends = ["install"]
-run = "hugo --gc --minify"
+run = "cmd /c hugo-build.bat"
 
 [tasks.server]
 description = "Run hugo server"
